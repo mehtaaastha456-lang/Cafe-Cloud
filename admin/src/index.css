@@ -1,0 +1,54 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins;
+}
+
+body{
+  background:#0d0d0d;
+  color:white;
+}
+
+.admin-page{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+}
+
+.admin-card{
+  width:450px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  padding:40px;
+  border-radius:24px;
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.admin-card h1{
+  text-align:center;
+  color:#d4af37;
+  margin-bottom:10px;
+}
+
+.admin-card input{
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  background:#1b1b1b;
+  color:white;
+}
+
+.admin-card button{
+  padding:15px;
+  border:none;
+  border-radius:40px;
+  cursor:pointer;
+  font-weight:700;
+  background:linear-gradient(135deg,#d4af37,#b8860b);
+}
